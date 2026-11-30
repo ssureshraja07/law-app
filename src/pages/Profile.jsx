@@ -16,6 +16,8 @@ import {
   workSteps,
 } from "../data/lawyer";
 import { contact } from "../data/contactus";
+import profile from "../images/profile.jpeg";
+
 
 function SectionTitle({ children }) {
   return (
@@ -54,14 +56,14 @@ export default function Profile() {
 
   return (
     <>
-      <PageHeader title="Profile" subtitle="The advocate and the team behind your case." image={banner} />
+      <PageHeader title="Profile" subtitle="The advocate and the team behind your case." image={profile} />
 
       <div className="mx-auto grid max-w-6xl gap-12 px-4 py-20 lg:grid-cols-3">
         {/* ---------- Sticky profile card ---------- */}
         <aside className="lg:sticky lg:top-24 lg:self-start">
           <Reveal variant="left">
             <div className="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-lg">
-              <img src={lawyer.photo} alt={lawyer.name} className="h-96 w-full object-cover object-top" />
+              <img src={profile} alt={lawyer.name} className="h-96 w-full object-cover object-top" />
               <div className="p-6">
                 <h2 className="font-serif text-2xl font-semibold text-slate-900">{lawyer.name}</h2>
                 <p className="text-sm font-medium text-amber-700">{lawyer.designation}</p>

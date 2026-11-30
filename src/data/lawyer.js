@@ -6,11 +6,12 @@ import officeImg from "../images/office.png";
 import team1 from "../images/team1.png";
 import team2 from "../images/team2.png";
 import team3 from "../images/team3.png";
+import profile from "../images/profile.jpeg";
 
 export const lawyer = {
-  name: "Moorthy Law Firm",
+  name: "Ellalan Law Firm",
   designation: "Advocate & Legal Consultant",
-  firm: "Moorthy Law Firm",
+  firm: "Ellalan Law Firm",
   photo: lawyerImg,
   officePhoto: officeImg,
   enrollmentNo: "TN/0000/2010", // Bar Council enrollment number
@@ -71,9 +72,9 @@ export const team = [
 export const profileBanner_ = profileBanner;
 
 export const profileIntro = {
-  headline: "Moorthy Law Firm",
+  headline: "Ellalan Law Firm",
   paragraphs: [
-    "Moorthy is a practising advocate with over 20+ years of experience in the District Courts and the Madras High Court, Madurai Bench. He is known for thorough case preparation, clear communication and a calm, practical approach to even the most stressful disputes.",
+    "Ellalan is a practising advocate with over 20+ years of experience in the District Courts and the Madras High Court, Madurai Bench. He is known for thorough case preparation, clear communication and a calm, practical approach to even the most stressful disputes.",
     "Born and raised in Madurai, he chose law to help ordinary people understand and protect their rights. Today he leads a team of advocates and associates who handle criminal, civil, property, family and business matters.",
   ],
 };

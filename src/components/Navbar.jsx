@@ -4,7 +4,7 @@ import { useMounted } from "./Reveal";
 import SocialIcon from "./SocialIcon";
 import { contact } from "../data/contactus";
 import { lawyer } from "../data/lawyer";
-import lawLogo from "../images/law-logo.png";
+import lawLogo from "../images/logo.jpeg";
 
 const links = [
   { to: "/", label: "Home" },
@@ -162,7 +162,7 @@ export default function Navbar() {
     <img
       src={lawLogo}
       alt={`${lawyer.name} logo`}
-      className="h-full w-full object-contain"
+      className="h-full w-full object-contain object-cover"
     />
   </span>
   <span className="leading-tight">

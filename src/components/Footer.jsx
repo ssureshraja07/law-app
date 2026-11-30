@@ -43,7 +43,7 @@ export default function Footer() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:grid-cols-2 lg:grid-cols-4">
         {/* 1. About */}
         <div>
-          <h2 className={heading}>{lawyer.firm}</h2>
+          <h2 className={heading}>{lawyer.name}</h2>
           <p className="mt-5 text-sm leading-relaxed">
             Trusted legal representation in criminal, civil, property and family matters. We give honest
             advice and prepare every case with care.
