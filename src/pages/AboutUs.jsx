@@ -55,42 +55,12 @@ export default function AboutUs() {
           </Reveal>
 
           <Reveal variant="up" delay={400}>
-            <dl className="mt-8 grid gap-4 rounded-lg bg-slate-50 p-6 text-sm sm:grid-cols-2">
-              {[
-                ["Enrollment No.", lawyer.enrollmentNo],
-                ["Bar Council", lawyer.barCouncil],
-                ["Experience", lawyer.experience],
-                ["Languages", lawyer.languages],
-                ["Office", lawyer.location],
-              ].map(([k, v]) => (
-                <div key={k}>
-                  <dt className="text-slate-500">{k}</dt>
-                  <dd className="font-semibold text-slate-900">{v}</dd>
-                </div>
-              ))}
-            </dl>
+            
           </Reveal>
         </div>
       </section>
 
-      {/* Numbers */}
-      <section className="bg-slate-900 py-14">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-4 text-center lg:grid-cols-4">
-          {[
-            { end: 15, label: "Years of Practice" },
-            { end: 4000, label: "Cases Handled" },
-            { end: 25, label: "Team Members" },
-            { end: 2500, label: "Free Consultations" },
-          ].map((s, i) => (
-            <Reveal key={s.label} variant="zoom" delay={i * 120}>
-              <div className="font-serif text-4xl font-semibold text-amber-400">
-                <Counter end={s.end} />
-              </div>
-              <p className="mt-2 text-sm text-slate-300">{s.label}</p>
-            </Reveal>
-          ))}
-        </div>
-      </section>
+      
 
       
 
@@ -100,20 +70,6 @@ export default function AboutUs() {
           <Reveal variant="left">
             <h2 className="font-serif text-2xl font-semibold text-slate-900">Education & Qualifications</h2>
             <ul className="mt-6 space-y-5">
-              {education.map((e) => (
-                <li key={e.title} className="border-l-4 border-amber-500 pl-4">
-                  <p className="font-semibold text-slate-900">{e.title}</p>
-                  <p className="text-sm text-slate-600">
-                    {e.place} &middot; {e.year}
-                  </p>
-                </li>
-              ))}
-            </ul>
-          </Reveal>
-
-          <Reveal variant="right">
-            <h2 className="font-serif text-2xl font-semibold text-slate-900">Courts of Practice</h2>
-            <ul className="mt-6 space-y-3">
               {practiceCourts.map((c) => (
                 <li key={c} className="flex items-center gap-3 text-slate-700">
                   <span className="h-2 w-2 shrink-0 rounded-full bg-amber-500" />
@@ -121,6 +77,9 @@ export default function AboutUs() {
                 </li>
               ))}
             </ul>
+          </Reveal>
+
+          <Reveal variant="right">
             <img
               src={lawyer.officePhoto}
               alt="Our office"

@@ -5,11 +5,11 @@ import bannerImg from "../images/contact-banner.png";
 export const contact = {
   officeImg,
   bannerImg,
-  phone: "+91 707107 16363",
-  phoneLink: "tel:+9170710716363",
-  whatsappNumber: "9170710716363", // country code + number, no + or spaces
+  phone: "+91 9655651717",
+  phoneLink: "tel:+919655651717",
+  whatsappNumber: "919655651717", // country code + number, no + or spaces
   email: "harshavtechs.com",
-  addressLines: ["No. 12, Court Road, Near District Court", "Madurai, Tamil Nadu - 625 001"],
+  addressLines: ["Ellalan Law Firm3A-2 First floor, GV arcade Birds road, Contontment,Trichy 620001"],
   hours: [
     { day: "Monday - Friday", time: "10:00 AM - 6:00 PM" },
     { day: "Saturday", time: "10:00 AM - 2:00 PM" },
